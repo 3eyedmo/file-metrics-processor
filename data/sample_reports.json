@@ -1,0 +1,30 @@
+[
+  {
+    "service": "EC2",
+    "region": "us-east-1",
+    "usage_hours": 1200,
+    "cost_usd": 350.75,
+    "requests": 1200000
+  },
+  {
+    "service": "S3",
+    "region": "us-east-1",
+    "usage_hours": 800,
+    "cost_usd": 90.2,
+    "requests": 540000
+  },
+  {
+    "service": "RDS",
+    "region": "us-west-2",
+    "usage_hours": 600,
+    "cost_usd": 210.4,
+    "requests": 230000
+  },
+  {
+    "service": "Lambda",
+    "region": "us-east-1",
+    "usage_hours": 400,
+    "cost_usd": 45.1,
+    "requests": 800000
+  }
+]

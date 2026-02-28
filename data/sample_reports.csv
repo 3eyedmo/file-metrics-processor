@@ -1,0 +1,7 @@
+service,region,usage_hours,cost_usd,requests
+EC2,us-east-1,1200,350.75,1200000
+S3,us-east-1,800,90.20,540000
+RDS,us-west-2,600,210.40,230000
+Lambda,us-east-1,400,45.10,800000
+CloudFront,global,300,65.90,1500000
+DynamoDB,us-west-1,500,130.30,420000
